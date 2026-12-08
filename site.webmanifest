@@ -1,0 +1,14 @@
+{
+  "name": "Mukesh Kumar \u2014 Portfolio",
+  "short_name": "Mukesh Kumar",
+  "icons": [
+    {
+      "src": "/portfolio-site/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#f5f5f7",
+  "background_color": "#f5f5f7",
+  "display": "browser"
+}
